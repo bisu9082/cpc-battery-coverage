@@ -1,0 +1,12 @@
+{
+  "title": "Data and code for: Coverage limits of the standard permeation test batteries for chemical protective clothing",
+  "upload_type": "dataset",
+  "description": "Derived datasets and analysis code supporting the article 'Coverage limits of the standard permeation test batteries for chemical protective clothing: industrial chemicals, high-hazard substances and warfare agents'. Manufacturer permeation records are not redistributed; a source manifest with URLs, retrieval dates and SHA-256 checksums is provided together with the extraction code.",
+  "creators": [
+    {"name": "Han, Inae", "affiliation": "CBRN Defense Research Institute, Seoul, Republic of Korea", "orcid": "0009-0002-6336-4242"},
+    {"name": "Kang, Ku", "affiliation": "CBRN Defense Research Institute, Seoul, Republic of Korea", "orcid": "0000-0001-8739-218X"}
+  ],
+  "keywords": ["chemical protective clothing", "permeation", "ASTM F1001", "ASTM F739", "applicability domain", "censored data"],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}

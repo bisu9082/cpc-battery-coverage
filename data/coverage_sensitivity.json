@@ -1,0 +1,56 @@
+{
+ "battery_extra_groups": [
+  "Secondary amine"
+ ],
+ "patterns": {
+  "Aldehyde": "[CX3;H1,H2;!$(C-[N,O,S])]=[OX1]",
+  "Acyl halide": "[CX3](=[OX1])[F,Cl,Br,I]",
+  "Sulfonic acid or sulfonate": "[SX4](=O)(=O)([#6])[OX2,OX1-]",
+  "Isocyanate": "[NX2]=C=[OX1]",
+  "Phenol": "c[OX2H]",
+  "Thiol": "[SX2H][#6]",
+  "Primary amine": "[NX3;H2;!$(N-C=[O,S,N])][#6]",
+  "Secondary amine": "[NX3;H1;!$(N-C=[O,S,N])]([#6])[#6]",
+  "Peroxide": "[OX2][OX2]",
+  "Acid anhydride": "[CX3](=O)[OX2][CX3](=O)",
+  "Hydrazine": "[NX3][NX3]",
+  "Aryl halide": "c[F,Cl,Br,I]",
+  "Sulfoxide or sulfone": "[#6][SX3,SX4](=O)[#6]",
+  "Aromatic nitrogen": "[nX2]"
+ },
+ "chart": {
+  "n": 385,
+  "outside_22": 123,
+  "outside_36": 224,
+  "newly_outside_by_group": {
+   "Primary amine": 27,
+   "Aryl halide": 17,
+   "Acyl halide": 15,
+   "Aromatic nitrogen": 10,
+   "Aldehyde": 9,
+   "Phenol": 8,
+   "Isocyanate": 5,
+   "Hydrazine": 5,
+   "Thiol": 4,
+   "Acid anhydride": 3,
+   "Peroxide": 3,
+   "Sulfonic acid or sulfonate": 2,
+   "Sulfoxide or sulfone": 1
+  }
+ },
+ "itf25": {
+  "n": 15,
+  "outside_22": 9,
+  "outside_36": 11,
+  "newly_outside_by_group": {
+   "Aldehyde": 1,
+   "Acyl halide": 1
+  }
+ },
+ "pfas": {
+  "n": 8,
+  "outside_22": 8,
+  "outside_36": 8,
+  "newly_outside_by_group": {}
+ }
+}

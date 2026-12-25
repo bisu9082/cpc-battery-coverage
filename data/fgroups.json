@@ -1,0 +1,205 @@
+{
+ "panel_elements": [
+  "C",
+  "Cl",
+  "H",
+  "N",
+  "Na",
+  "O",
+  "S"
+ ],
+ "panel_groups": [
+  "Alcohol",
+  "Alkene",
+  "Amide",
+  "Aromatic ring",
+  "Epoxide",
+  "Ester",
+  "Ether",
+  "Haloalkane",
+  "Haloalkene",
+  "Ketone",
+  "Nitrile",
+  "Thiocarbonyl"
+ ],
+ "agents": [
+  {
+   "agent": "Sulfur mustard HD",
+   "cas": "505-60-2",
+   "elements": [
+    "C",
+    "Cl",
+    "H",
+    "S"
+   ],
+   "groups": [
+    "Haloalkane",
+    "Thioether",
+    "beta-haloalkyl"
+   ],
+   "missing_elements": [],
+   "missing_groups": [
+    "Thioether",
+    "beta-haloalkyl"
+   ]
+  },
+  {
+   "agent": "Nitrogen mustard HN-3",
+   "cas": "555-77-1",
+   "elements": [
+    "C",
+    "Cl",
+    "H",
+    "N"
+   ],
+   "groups": [
+    "Haloalkane",
+    "Tertiary amine",
+    "beta-haloalkyl"
+   ],
+   "missing_elements": [],
+   "missing_groups": [
+    "Tertiary amine",
+    "beta-haloalkyl"
+   ]
+  },
+  {
+   "agent": "Lewisite L",
+   "cas": "541-25-3",
+   "elements": [
+    "As",
+    "C",
+    "Cl",
+    "H"
+   ],
+   "groups": [
+    "Alkene",
+    "Haloalkene",
+    "Organoarsenical"
+   ],
+   "missing_elements": [
+    "As"
+   ],
+   "missing_groups": [
+    "Organoarsenical"
+   ]
+  },
+  {
+   "agent": "Tabun GA",
+   "cas": "77-81-6",
+   "elements": [
+    "C",
+    "H",
+    "N",
+    "O",
+    "P"
+   ],
+   "groups": [
+    "Nitrile",
+    "P-N",
+    "Phosphoryl"
+   ],
+   "missing_elements": [
+    "P"
+   ],
+   "missing_groups": [
+    "P-N",
+    "Phosphoryl"
+   ]
+  },
+  {
+   "agent": "Sarin GB",
+   "cas": "107-44-8",
+   "elements": [
+    "C",
+    "F",
+    "H",
+    "O",
+    "P"
+   ],
+   "groups": [
+    "P-F",
+    "Phosphoryl"
+   ],
+   "missing_elements": [
+    "F",
+    "P"
+   ],
+   "missing_groups": [
+    "P-F",
+    "Phosphoryl"
+   ]
+  },
+  {
+   "agent": "Soman GD",
+   "cas": "96-64-0",
+   "elements": [
+    "C",
+    "F",
+    "H",
+    "O",
+    "P"
+   ],
+   "groups": [
+    "P-F",
+    "Phosphoryl"
+   ],
+   "missing_elements": [
+    "F",
+    "P"
+   ],
+   "missing_groups": [
+    "P-F",
+    "Phosphoryl"
+   ]
+  },
+  {
+   "agent": "Cyclosarin GF",
+   "cas": "329-99-7",
+   "elements": [
+    "C",
+    "F",
+    "H",
+    "O",
+    "P"
+   ],
+   "groups": [
+    "P-F",
+    "Phosphoryl"
+   ],
+   "missing_elements": [
+    "F",
+    "P"
+   ],
+   "missing_groups": [
+    "P-F",
+    "Phosphoryl"
+   ]
+  },
+  {
+   "agent": "VX",
+   "cas": "50782-69-9",
+   "elements": [
+    "C",
+    "H",
+    "N",
+    "O",
+    "P",
+    "S"
+   ],
+   "groups": [
+    "P-S",
+    "Phosphoryl",
+    "Tertiary amine"
+   ],
+   "missing_elements": [
+    "P"
+   ],
+   "missing_groups": [
+    "P-S",
+    "Phosphoryl",
+    "Tertiary amine"
+   ]
+  }
+ ]
+}

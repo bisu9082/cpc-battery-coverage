@@ -1,0 +1,5 @@
+{"_note":"Single, well-defined compounds for which the CAS resolver returned no structure. SMILES assigned by hand from the compound name; used for the element and group axes only.",
+ "7783-82-6":"F[W](F)(F)(F)(F)F",
+ "623-53-0":"CCOC(=O)OC",
+ "109-63-7":"CCOCC.FB(F)F",
+ "353-42-4":"COC.FB(F)F"}

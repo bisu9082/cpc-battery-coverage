@@ -1,0 +1,33 @@
+maker,fabric,method,test_limit_min,agent,lower,upper,kind
+Kappler,Z200,ASTM F739,480,Mustard (HD),240,240.0,exact
+Kappler,Z200,ASTM F739,480,Lewisite (L),480,,right
+Kappler,Z200,ASTM F739,480,Sarin (GB),480,,right
+Kappler,Z300,ASTM F739,480,Mustard (HD),480,,right
+Kappler,Z300,ASTM F739,480,Lewisite (L),240,240.0,exact
+Kappler,Z300,ASTM F739,480,Sarin (GB),480,,right
+Kappler,Z300,ASTM F739,480,VX,480,,right
+Kappler,Z500,MIL-STD-282 and/or NFPA 1994,480,Mustard (HD),480,,right
+Kappler,Z500,MIL-STD-282 and/or NFPA 1994,480,Lewisite (L),480,,right
+Kappler,Z500,MIL-STD-282 and/or NFPA 1994,480,Sarin (GB),480,,right
+Kappler,Z500,MIL-STD-282 and/or NFPA 1994,480,VX,480,,right
+Kappler,Z500,MIL-STD-282 and/or NFPA 1994,60,Soman (GD),60,,right
+Ansell,AlphaTec 4000,FINABEL 0.7.C,1440,Mustard (HD),1440,,right
+Ansell,AlphaTec 4000,FINABEL 0.7.C,1440,Lewisite (L),300,300.0,exact
+Ansell,AlphaTec 4000,FINABEL 0.7.C,1440,Sarin (GB),1440,,right
+Ansell,AlphaTec 4000,FINABEL 0.7.C,1440,Soman (GD),1440,,right
+Ansell,AlphaTec 4000,FINABEL 0.7.C,1440,Tabun (GA),1440,,right
+Ansell,AlphaTec 4000,FINABEL 0.7.C,1440,VX,1440,,right
+Ansell,AlphaTec 5000,FINABEL 0.7.C,1440,Mustard (HD),1060,1060.0,exact
+Ansell,AlphaTec 5000,FINABEL 0.7.C,1440,Lewisite (L),390,570.0,interval
+Ansell,AlphaTec 5000,FINABEL 0.7.C,1440,Sarin (GB),1440,,right
+Ansell,AlphaTec 5000,FINABEL 0.7.C,1440,VX,1440,,right
+Lakeland,Interceptor Plus,FINABEL,1440,Mustard (HD),1440,,right
+Lakeland,Interceptor Plus,FINABEL,1440,Lewisite (L),1440,,right
+Lakeland,Interceptor Plus,FINABEL,1440,Sarin (GB),1440,,right
+Lakeland,Interceptor Plus,FINABEL,1440,Soman (GD),1440,,right
+Lakeland,Interceptor Plus,FINABEL,1440,Tabun (GA),1440,,right
+Lakeland,Interceptor Plus,FINABEL,1440,VX,1440,,right
+Respirex,Chemprotex 300,FINABEL 0.7.C,2880,Mustard (HD),2880,,right
+Respirex,Chemprotex 300,FINABEL 0.7.C,2880,Sarin (GB),2880,,right
+Respirex,Chemprotex 300,FINABEL 0.7.C,2880,Soman (GD),2880,,right
+Respirex,Chemprotex 300,FINABEL 0.7.C,2880,VX,2880,,right
