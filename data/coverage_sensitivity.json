@@ -21,14 +21,14 @@
  "chart": {
   "n": 385,
   "outside_22": 123,
-  "outside_36": 224,
+  "outside_36": 226,
   "newly_outside_by_group": {
-   "Primary amine": 27,
+   "Primary amine": 28,
    "Aryl halide": 17,
    "Acyl halide": 15,
    "Aromatic nitrogen": 10,
+   "Phenol": 10,
    "Aldehyde": 9,
-   "Phenol": 8,
    "Isocyanate": 5,
    "Hydrazine": 5,
    "Thiol": 4,

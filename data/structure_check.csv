@@ -1,0 +1,506 @@
+cas,name,formula,used,check
+100-00-5,1-Chloro-4-nitrobenzene,C6H4ClNO2,[O-][N+](=O)c1ccc(Cl)cc1,ok
+100-37-8,"N,N-Diethylethanolamine",C6H15NO,CCN(CC)CCO,ok
+100-41-4,Ethylbenzene,C8H10,CCc1ccccc1,ok
+100-42-5,Styrene,C8H8,C=Cc1ccccc1,ok
+100-43-6,4-Vinylpyridine,C7H7N,C=Cc1ccncc1,ok
+100-44-7,Benzyl chloride,C7H7Cl,ClCc1ccccc1,ok
+100-47-0,Benzonitrile,C7H5N,N#Cc1ccccc1,ok
+100-51-6,Benzyl alcohol,C7H8O,OCc1ccccc1,ok
+100-52-7,Benzaldehyde,C7H6O,O=Cc1ccccc1,ok
+100-84-5,,,,"printed CAS superseded, structure not used"
+10024-97-2,Nitrous oxide,N2O,[N-]=[N+]=O,ok
+10025-67-9,Sulfur monochloride,Cl2S2,ClSSCl,ok
+10025-87-3,Phosphoric trichloride,Cl3OP,Cl[P](Cl)(Cl)=O,ok
+10026-04-7,"Silane, tetrachloro-",Cl4Si,Cl[Si](Cl)(Cl)Cl,ok
+10026-13-8,Phosphorus pentachloride,Cl5P,Cl[P](Cl)(Cl)(Cl)Cl,ok
+1003-09-4,"Thiophene, 2-bromo-",C4H3BrS,Brc1sccc1,ok
+10034-82-9,Sodium chromate tetrahydrate,CrH8Na2O8,[Na+].[Na+].[O-][Cr]([O-])(=O)=O,ok
+10034-85-2,Hydrogen iodide,HI,[H+].[I-],ok
+10035-10-6,Hydrobromic acid,BrH,[H+].[Br-],ok
+10049-04-4,Chlorine dioxide,ClO2,[O-][Cl]=O,ok
+10049-06-6,Titanium chloride (TiCl2),Cl2Ti,[Cl-].[Cl-].[Ti++],ok
+101-14-4,"4,4'-Methylenebis(2-chloroaniline)",C13H12Cl2N2,Nc1ccc(Cc2ccc(N)c(Cl)c2)cc1Cl,ok
+101-68-8,"4,4'-Diphenylmethane diisocyanate",C15H10N2O2,O=C=Nc1ccc(Cc2ccc(cc2)N=C=O)cc1,ok
+101-77-9,"4,4'-Diaminobiphenyl methane",C13H14N2,Nc1ccc(Cc2ccc(N)cc2)cc1,ok
+10102-43-9,Nitric oxide,NO,N=O,ok
+10102-44-0,Nitrogen dioxide,NO2,[O-][N+]=O,ok
+10112-91-1,Mercury chloride (Hg2Cl2),,[Cl-].[Cl-].[Hg+][Hg+],no reference formula
+102-69-2,Tripropylamine,C9H21N,CCCN(CCC)CCC,ok
+102-82-9,Tributylamine,C12H27N,CCCCN(CCCC)CCCC,ok
+10217-52-4,Hydrazine hydrate,,O.NN,no reference formula
+10265-92-6,Methamidophos,C2H8NO2PS,CO[P](N)(=O)SC,ok
+10294-33-4,Boron tribromide,BBr3,BrB(Br)Br,ok
+10294-34-5,Boron trichloride,BCl3,ClB(Cl)Cl,ok
+103-67-3,N-Methylbenzylamine,C8H11N,CNCc1ccccc1,ok
+10436-39-2,"1,1,2,3-Tetrachloropropene",C3H2Cl4,ClCC(Cl)=C(Cl)Cl,ok
+105-39-5,Ethyl chloroacetate,C4H7ClO2,CCOC(=O)CCl,ok
+10544-72-6,Nitrogen tetroxide,N2O4,[O-][N+](=O)[N+]([O-])=O,ok
+10545-99-0,Sulphur dichloride,Cl2S,ClSCl,ok
+106-42-3,p-Xylene,C8H10,Cc1ccc(C)cc1,ok
+106-43-4,4-Chlorotoluene,C7H7Cl,Cc1ccc(Cl)cc1,ok
+106-46-7,"1,4-Dichlorobenzene",C6H4Cl2,Clc1ccc(Cl)cc1,ok
+106-47-8,4-Chloroaniline,C6H6ClN,Nc1ccc(Cl)cc1,ok
+106-48-9,4-Chlorophenol,C6H5ClO,Oc1ccc(Cl)cc1,ok
+106-50-3,"1,4-Benzenediamine",C6H8N2,Nc1ccc(N)cc1,ok
+106-88-7,"1,2-Epoxybutane",C4H8O,CCC1CO1,ok
+106-89-8,Epichlorohydrin,C3H5ClO,ClCC1CO1,ok
+106-93-4,"1,2-Dibromoethane",C2H4Br2,BrCCBr,ok
+106-94-5,1-Bromopropane,C3H7Br,CCCBr,ok
+106-99-0,"1,3-Butadiene",C4H6,C=CC=C,ok
+107-02-8,Acrolein,C3H4O,C=CC=O,ok
+107-05-1,Allyl chloride,C3H5Cl,ClCC=C,ok
+107-06-2,"1,2-Dichloroethane",C2H4Cl2,ClCCCl,ok
+107-07-3,2-Chloroethanol,C2H5ClO,OCCCl,ok
+107-10-8,Propylamine,C3H9N,CCCN,ok
+107-12-0,Propionitrile,C3H5N,CCC#N,ok
+107-13-1,Acrylonitrile,C3H3N,C=CC#N,ok
+107-15-3,Ethylenediamine,C2H8N2,NCCN,ok
+107-18-6,Allyl alcohol,C3H6O,OCC=C,ok
+107-19-7,Propargyl alcohol,C3H4O,OCC#C,ok
+107-21-1,Ethylene glycol,C2H6O2,OCCO,ok
+107-30-2,Chloromethyl methyl ether,C2H5ClO,COCCl,ok
+107-44-8,Sarin,C4H10FO2P,CC(C)O[P](C)(F)=O,ok
+107-92-6,Butanoic acid,C4H8O2,CCCC(O)=O,ok
+108-05-4,Vinyl acetate,C4H6O2,CC(=O)OC=C,ok
+108-10-1,4-Methyl-2-pentanone,C6H12O,CC(C)CC(C)=O,ok
+108-21-4,Isopropyl acetate,C5H10O2,CC(C)OC(C)=O,ok
+108-24-7,Acetic anhydride,C4H6O3,CC(=O)OC(C)=O,ok
+108-31-6,"2,5-Furandione",C4H2O3,O=C1OC(=O)C=C1,ok
+108-32-7,Propylene carbonate,C4H6O3,CC1COC(=O)O1,ok
+108-38-3,m-Xylene,C8H10,Cc1cccc(C)c1,ok
+108-39-4,m-Cresol,C7H8O,Cc1cccc(O)c1,ok
+108-44-1,3-Methylaniline,C7H9N,Cc1cccc(N)c1,ok
+108-59-8,Dimethyl malonate,C5H8O4,COC(=O)CC(=O)OC,ok
+108-77-0,"2,4,6-Trichloro-s-triazine",C3Cl3N3,Clc1nc(Cl)nc(Cl)n1,ok
+108-87-2,Methylcyclohexane,C7H14,CC1CCCCC1,ok
+108-88-3,Toluene,C7H8,Cc1ccccc1,ok
+108-90-7,Chlorobenzene,C6H5Cl,Clc1ccccc1,ok
+108-94-1,Cyclohexanone,C6H10O,O=C1CCCCC1,ok
+108-95-2,Phenol,C6H6O,Oc1ccccc1,ok
+108-98-5,Benzenethiol,C6H6S,Sc1ccccc1,ok
+108-99-6,3-Methylpyridine,C6H7N,Cc1cccnc1,ok
+109-06-8,2-Methylpyridine,C6H7N,Cc1ccccn1,ok
+109-43-3,Dibutyl decanedioate,C18H34O4,CCCCOC(=O)CCCCCCCCC(=O)OCCCC,ok
+109-52-4,Pentanoic acid,C5H10O2,CCCCC(O)=O,ok
+109-61-5,Propyl chloroformate,C4H7ClO2,CCCOC(Cl)=O,ok
+109-63-7,(Diethyl ether)trifluoroborane,C4H10BF3O,CCOCC.FB(F)F,group set differs
+109-65-9,1-Bromobutane,C4H9Br,CCCCBr,ok
+109-66-0,Pentane,C5H12,CCCCC,ok
+109-73-9,Butylamine,C4H11N,CCCCN,ok
+109-77-3,Propanedinitrile,C3H2N2,N#CCC#N,ok
+109-86-4,2-Methoxyethanol,C3H8O2,COCCO,ok
+109-89-7,Diethylamine,C4H11N,CCNCC,ok
+109-99-9,Tetrahydrofuran,C4H8O,C1CCOC1,ok
+110-00-9,Furan,C4H4O,o1cccc1,ok
+110-02-1,Thiophene,C4H4S,s1cccc1,ok
+110-16-7,Maleic acid,C4H4O4,OC(=O)\C=C\C(O)=O,ok
+110-49-6,2-Methoxyethyl acetate,C5H10O3,COCCOC(C)=O,ok
+110-54-3,n-Hexane,C6H14,CCCCCC,ok
+110-80-5,2-Ethoxyethanol,C4H10O2,CCOCCO,ok
+110-82-7,Cyclohexane,C6H12,C1CCCCC1,ok
+110-86-1,Pyridine,C5H5N,c1ccncc1,ok
+110-91-8,Morpholine,C4H9NO,C1COCCN1,ok
+11097-69-1,Aroclor 1254,,Clc1cccc(c1Cl)c2ccc(Cl)c(Cl)c2Cl,no reference formula
+111-15-9,Ethylene glycol monoethyl ether acetate,C6H12O3,CCOCCOC(C)=O,ok
+111-30-8,Glutaraldehyde,C5H8O2,O=CCCCC=O,ok
+111-40-0,Diethylenetriamine,C4H13N3,NCCNCCN,ok
+111-41-1,N-(Hydroxyethyl)ethylenediamine,C4H12N2O,NCCNCCO,ok
+111-42-2,Diethanolamine,C4H11NO2,OCCNCCO,ok
+111-44-4,Bis(chloroethyl) ether,C4H8Cl2O,ClCCOCCCl,ok
+111-65-9,Octane,C8H18,CCCCCCCC,ok
+111-69-3,Hexanedinitrile,C6H8N2,N#CCCCCC#N,ok
+111-76-2,2-Butoxyethanol,C6H14O2,CCCCOCCO,ok
+1118-46-3,Butyltin trichloride,C4H9Cl3Sn,[Cl]|[Sn](|[Cl])(|[Cl])CCCC,ok
+112-24-3,"N1,N2-Bis(2-aminoethyl)-1,2-ethanediamine",C6H18N4,NCCNCCNCCN,ok
+112-34-5,2-(2-Butoxyethoxy)ethanol,C8H18O3,CCCCOCCOCCO,ok
+112-57-2,Tetraethylenepentamine,C8H23N5,NCCNCCNCCNCCN,ok
+115-10-6,Dimethyl ether,C2H6O,COC,ok
+115-20-8,"2,2,2-Trichloroethanol",C2H3Cl3O,OCC(Cl)(Cl)Cl,ok
+117-81-7,Di(2-ethylhexyl) phthalate,C24H38O4,CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC,ok
+119-36-8,Methyl salicylate,C8H8O3,COC(=O)c1ccccc1O,ok
+120-12-7,Anthracene,C14H10,c1ccc2cc3ccccc3cc2c1,ok
+120-80-9,"1,​2-​Benzenediol",C6H6O2,Oc1ccccc1O,ok
+120-82-1,"1,2,4-Trichlorobenzene",C6H3Cl3,Clc1ccc(Cl)c(Cl)c1,ok
+121-44-8,Triethylamine,C6H15N,CCN(CC)CC,ok
+121-69-7,"N,N-Dimethylaniline",C8H11N,CN(C)c1ccccc1,ok
+121-75-5,Malathion,C10H19O6PS2,CCOC(=O)CC(S[P](=S)(OC)OC)C(=O)OCC,ok
+12125-01-8,Ammonium fluoride,FH4N,[NH4+].[F-],ok
+122-60-1,Phenyl glycidyl ether,C9H10O2,C1OC1COc2ccccc2,ok
+123-38-6,Propanal,C3H6O,CCC=O,ok
+123-39-7,N-Methylformamide,C2H5NO,CNC=O,ok
+123-51-3,Isopentyl alcohol,C5H12O,CC(C)CCO,ok
+123-72-8,Butyraldehyde,C4H8O,CCCC=O,ok
+123-73-9,(E)-Crotonaldehyde,C4H6O,C/C=C/C=O,ok
+123-75-1,Pyrrolidine,C4H9N,C1CCNC1,ok
+123-86-4,Butyl acetate,C6H12O2,CCCCOC(C)=O,ok
+123-91-1,"1,4-Dioxane",C4H8O2,C1COCCO1,ok
+124-09-4,"1,6-Hexanediamine",C6H16N2,NCCCCCCN,ok
+124-40-3,Dimethylamine,C2H7N,CNC,ok
+124-41-4,"Methanol, sodium salt",CH3NaO,[Na+].C[O-],ok
+124-63-0,Methanesulfonyl chloride,CH3ClO2S,C[S](Cl)(=O)=O,ok
+126-73-8,Tributyl phosphate,C12H27O4P,CCCCO[P](=O)(OCCCC)OCCCC,ok
+126-99-8,Chloroprene,C4H5Cl,ClC(=C)C=C,ok
+127-08-2,Potassium acetate,C2H3KO2,[K+].CC([O-])=O,ok
+127-18-4,Tetrachloroethylene,C2Cl4,ClC(Cl)=C(Cl)Cl,ok
+127-19-5,"N,N-Dimethylacetamide",C4H9NO,CN(C)C(C)=O,ok
+1310-58-3,Potassium hydroxide,HKO,[OH-].[K+],ok
+1310-73-2,Sodium hydroxide,HNaO,[OH-].[Na+],ok
+1313-82-2,Disodium sulfide,Na2S,[Na+].[Na+].[SH-],ok
+13171-21-6,Phosphamidon,C10H19ClNO5P,CCN(CC)C(=O)\C(Cl)=C(/C)O[P](=O)(OC)OC,ok
+1319-77-3,Cresol,C7H8O,Cc1ccc(O)cc1,ok
+13252-13-6,Perfluoro-2-methyl-3-oxahexanoic acid,C6HF11O3,OC(=O)C(F)(OC(F)(F)C(F)(F)C(F)(F)F)C(F)(F)F,ok
+13284-42-9,2-Pentenenitrile,C5H7N,CC\C=C\C#N,ok
+1330-20-7,Xylenes,C8H10,Cc1cccc(C)c1,ok
+1330-78-5,Tris(methylphenyl) phosphate,C21H21O4P,Cc1ccc(O[P](=O)(Oc2ccc(C)cc2)Oc3ccc(C)cc3)cc1,ok
+13319-75-0,Boron trifluoride dihydrate,BF3H4O2,O.O.FB(F)F,ok
+1333-82-0,Chromium trioxide,CrO3,O=[Cr](=O)=O,ok
+1336-21-6,Ammonium hydroxide,H5NO,[NH4+].[OH-],ok
+13360-57-1,Dimethylsulphamoyl chloride,C2H6ClNO2S,CN(C)[S](Cl)(=O)=O,ok
+1338-23-4,2-Butanone peroxide,C8H18O6,CCC(C)(OO)OOC(C)(CC)OO,ok
+1341-49-7,Ammonium hydrogen difluoride,F2H5N,[H+].[NH4+].[F-].[F-],ok
+13463-39-3,Nickel tetracarbonyl,C4NiO4,[Ni].[C-]#[O+].[C-]#[O+].[C-]#[O+].[C-]#[O+],ok
+140-29-4,Benzyl cyanide,C8H7N,N#CCc1ccccc1,ok
+140-31-8,1-(2-Aminoethyl)piperazine,C6H15N3,NCCN1CCNCC1,ok
+140-88-5,Ethyl acrylate,C5H8O2,CCOC(=O)C=C,ok
+141-32-2,Butyl acrylate,C7H12O2,CCCCOC(=O)C=C,ok
+141-43-5,Ethanolamine,C2H7NO,NCCO,ok
+141-78-6,Ethyl acetate,C4H8O2,CCOC(C)=O,ok
+142-82-5,Heptane,C7H16,CCCCCCC,ok
+142-96-1,Butyl ether,C8H18O,CCCCOCCCC,ok
+143-33-9,Sodium cyanide (Na(CN)),CNNa,[Na+].[C-]#N,ok
+144-62-7,Oxalic acid,C2H2O4,OC(=O)C(O)=O,ok
+1461-22-9,Tributyltin chloride,C12H27ClSn,[Cl]|[Sn](CCCC)(CCCC)CCCC,ok
+149-57-5,2-Ethylhexanoic acid,C8H16O2,CCCCC(CC)C(O)=O,ok
+1493-13-6,Trifluoromethanesulfonic acid,CHF3O3S,OS(=O)(=O)C(F)(F)F,ok
+151-50-8,Potassium cyanide,CKN,[K+].[C-]#N,ok
+151-56-4,Ethyleneimine,C2H5N,C1CN1,ok
+154-93-8,"N,N'-Bis(2-chloroethyl)-N-nitrosourea",C5H9Cl2N3O2,ClCCNC(=O)N(CCCl)N=O,ok
+15520-10-2,2-Methylpentanediamine,C6H16N2,CC(CN)CCCN,ok
+15663-27-1,Cisplatin,Cl2H4N2Pt,N|[Pt](|N)(|[Cl])|[Cl],ok
+1634-04-4,Methyl tert-butyl ether,C5H12O,COC(C)(C)C,ok
+1658-42-0,Methyl 2-pyridylacetate,C8H9NO2,COC(=O)Cc1ccccn1,ok
+1675-54-3,Bisphenol A diglycidyl ether,C21H24O4,CC(C)(c1ccc(OCC2CO2)cc1)c3ccc(OCC4CO4)cc3,ok
+16752-77-5,Methomyl,C5H10N2O2S,CNC(=O)O\N=C(/C)SC,ok
+16872-11-0,Fluoboric acid,BF4H,[H+].F[B-](F)(F)F,ok
+16893-85-9,Sodium hexafluorosilicate,F6Na2Si,[Na+].[Na+].F[Si--](F)(F)(F)(F)F,ok
+16961-83-4,"Silicate(2-), hexafluoro-, dihydrogen",F6H2Si,F[Si--](F)(F)(F)(F)F.[H+].[H+],ok
+1758-73-2,Amino(imino)methanesulfinic acid,CH4N2O2S,NC(=N)[S](O)=O,ok
+1761-71-3,"4,4'-Diaminodicyclohexylmethane",C13H26N2,NC1CCC(CC1)CC2CCC(N)CC2,ok
+1763-23-1,Perfluorooctanesulfonic acid,C8HF17O3S,O[S](=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,ok
+1885-14-9,Phenyl carbonochloridate,C7H5ClO2,ClC(=O)Oc1ccccc1,ok
+19287-45-7,Diborane,B2H6,BB,ok
+2052-49-5,"1-Butanaminium, N,N,N-tributyl-, hydroxide",C16H37NO,[OH-].CCCC[N+](CCCC)(CCCC)CCCC,ok
+21324-40-3,"Phosphate(1-), hexafluoro-, lithium",F6LiP,[Li+].F[P-](F)(F)(F)(F)F,ok
+2217-15-4,Diisopropyl tartrate,C10H18O6,CC(C)OC(=O)C(O)C(O)C(=O)OC(C)C,ok
+25136-40-9,,,,no CompTox record
+25316-40-9,Doxorubicin hydrochloride,C27H30ClNO11,Cl.COc1cccc2C(=O)c3c(O)c4C[C@](O)(C[C@H](O[C@H]5C[C@H](N)[C@H](O)[C@H](C)O5)c4c(O)c3C(=O)c12)C(=O)CO,ok
+25340-17-4,Diethylbenzene,C10H14,CCc1ccccc1CC,ok
+2551-62-4,Sulfur fluoride (SF6),F6S,F[S](F)(F)(F)(F)F,ok
+25899-50-7,(2Z)-2-Pentenenitrile,C5H7N,CC\C=C/C#N,ok
+2634-33-5,"1,2-Benzisothiazolin-3-one",C7H5NOS,O=C1NSc2ccccc12,ok
+26471-62-5,Toluene diisocyanate,C9H6N2O2,Cc1ccc(cc1N=C=O)N=C=O,ok
+2682-20-4,2-Methyl-3(2H)-isothiazolone,C4H5NOS,CN1SC=CC1=O,ok
+2855-13-2,Isophorone diamine,C10H22N2,CC1(C)CC(N)CC(C)(CN)C1,ok
+288-47-1,Thiazole,C3H3NS,s1ccnc1,ok
+2921-88-2,Chlorpyrifos,C9H11Cl3NO3PS,CCO[P](=S)(OCC)Oc1nc(Cl)c(Cl)cc1Cl,ok
+298-00-0,Methyl parathion,C8H10NO5PS,CO[P](=S)(OC)Oc1ccc(cc1)[N+]([O-])=O,ok
+29921-57-1,Isopropyl bromoacetate,C5H9BrO2,CC(C)OC(=O)CBr,ok
+302-01-2,Hydrazine,H4N2,NN,ok
+307-24-4,Perfluorohexanoic acid,C6HF11O2,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,ok
+308074-23-9,Black pulping liquors,,,no structure used
+30894-74-7,"2,4-Dichloro-6-(propan-2-yl)-1,3,5-triazine",C6H7Cl2N3,CC(C)c1nc(Cl)nc(Cl)n1,ok
+3173-53-3,Isocyanatocyclohexane,C7H11NO,O=C=NC1CCCCC1,ok
+329-99-7,Cyclosarin,C7H14FO2P,C[P](F)(=O)OC1CCCCC1,ok
+33069-62-4,Paclitaxel,C47H51NO14,CC(=O)O[C@H]1C(=O)[C@]2(C)[C@@H](O)C[C@H]3OC[C@@]3(OC(C)=O)C2[C@H](OC(=O)c4ccccc4)[C@]5(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c6ccccc6)c7ccccc7)C(=C1C5(C)C)C,ok
+333-41-5,Diazinon,C12H21N2O3PS,CCO[P](=S)(OCC)Oc1cc(C)nc(n1)C(C)C,ok
+33419-42-0,Etoposide,C29H32O13,COc1cc(cc(OC)c1O)[C@H]2[C@@H]3[C@H](COC3=O)[C@H](O[C@@H]4O[C@@H]5CO[C@@H](C)O[C@H]5[C@H](O)[C@H]4O)c6cc7OCOc7cc26,ok
+335-67-1,Perfluorooctanoic acid,C8HF15O2,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,ok
+3377-92-2,,,,"printed CAS superseded, structure not used"
+353-42-4,Boron Trifluoride Compound With Methyl Ether (1:1),C2H6BF3O,COC.FB(F)F,ok
+3536-96-7,"Magnesium, chloroethenyl-",C2H3ClMg,[Mg++]|[CH-]=C.[Cl-],ok
+355-46-4,Perfluorohexanesulfonic acid,C6HF13O3S,O[S](=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,ok
+3607-78-1,"Propane, 1,1,1,3,3,3-hexachloro-",C3H2Cl6,ClC(Cl)(Cl)CC(Cl)(Cl)Cl,ok
+367-25-9,"2,4-Difluorophenylamine",C6H5F2N,Nc1ccc(F)cc1F,ok
+375-22-4,Perfluorobutanoic acid,C4HF7O2,OC(=O)C(F)(F)C(F)(F)C(F)(F)F,ok
+375-73-5,Perfluorobutanesulfonic acid,C4HF9O3S,O[S](=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,ok
+375-95-1,Perfluorononanoic acid,C9HF17O2,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,ok
+3778-73-2,Ifosfamide,C7H15Cl2N2O2P,ClCCN[P]1(=O)OCCCN1CCCl,ok
+382-10-5,"1,1-Bis(trifluoromethyl)ethene",C4H2F6,FC(F)(F)C(=C)C(F)(F)F,ok
+38641-94-0,Glyphosate isopropylamine,C6H17N2O5P,CC(C)N.OC(=O)CNC[P](O)(O)=O,ok
+41575-94-4,Carboplatin,C6H12N2O4Pt,N|[Pt++]|1(|N)|OC(=O)C2(CCC2)C(O|1)=O,ok
+420-04-2,Cyanamide,CH2N2,NC#N,ok
+4553-62-2,2-Methylpentanedinitrile,C6H8N2,CC(CCC#N)C#N,ok
+460-00-4,1-Bromo-4-fluorobenzene,C6H4BrF,Fc1ccc(Br)cc1,ok
+461-82-5,4-Trifluoromethoxyaniline,C7H6F3NO,Nc1ccc(OC(F)(F)F)cc1,ok
+462-06-6,Fluorobenzene,C6H5F,Fc1ccccc1,ok
+4635-87-4,3-Pentenenitrile,C5H7N,C\C=C\CC#N,ok
+50-00-0,Formaldehyde,CH2O,C=O,ok
+50-07-7,Mitomycin C,C15H18N4O5,CO[C@@]12[C@H](COC(N)=O)C3=C(N1C[C@@H]4N[C@H]24)C(=O)C(=C(N)C3=O)C,ok
+50-18-0,Cyclophosphamide,C7H15Cl2N2O2P,ClCCN(CCCl)[P]1(=O)NCCCO1,ok
+503-38-8,"Carbonochloridic acid, trichloromethyl ester",C2Cl4O2,ClC(=O)OC(Cl)(Cl)Cl,ok
+504-29-0,2-Aminopyridine,C5H6N2,Nc1ccccn1,ok
+505-60-2,Bis-(2-chloroethyl)sulfide,C4H8Cl2S,ClCCSCCCl,ok
+50782-69-9,VX nerve agent,C11H26NO2PS,CCO[P](C)(=O)SCCN(C(C)C)C(C)C,ok
+51-21-8,5-Fluorouracil,C4H3FN2O2,FC1=CNC(=O)NC1=O,ok
+512-56-1,Trimethyl orthophosphate,C3H9O4P,CO[P](=O)(OC)OC,ok
+513-42-8,Methallyl alcohol,C4H8O,CC(=C)CO,ok
+52-24-4,Thiotepa,C6H12N3PS,S=[P](N1CC1)(N2CC2)N3CC3,ok
+52315-07-8,Cypermethrin,C22H19Cl2NO3,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2,ok
+52583-42-3,Red fuming nitric acid,,,no structure used
+526-84-7,,,,no CompTox record
+5329-14-6,Sulfamic acid,H3NO3S,N[S](O)(=O)=O,ok
+534-07-6,"1,3-Dichloropropanone",C3H4Cl2O,ClCC(=O)CCl,ok
+534-85-0,2-Aminodiphenylamine,C12H12N2,Nc1ccccc1Nc2ccccc2,ok
+5394-63-8,"2,2,6-Trimethyl-4H-1,3-dioxin-4-one",C7H10O3,CC1=CC(=O)OC(C)(C)O1,ok
+54-11-5,(-)-Nicotine,C10H14N2,CN1CCC[C@H]1c2cccnc2,ok
+541-25-3,Lewisite,C2H2AsCl3,Cl/C=C/[As](Cl)Cl,ok
+541-41-3,Ethyl chloroformate,C3H5ClO2,CCOC(Cl)=O,ok
+541-73-1,"1,3-Dichlorobenzene",C6H4Cl2,Clc1cccc(Cl)c1,ok
+542-75-6,"1,3-Dichloropropene",C3H4Cl2,ClC\C=C/Cl,ok
+546-68-9,"2-Propanol, titanium(4+) salt",C12H28O4Ti,[Ti+4].CC(C)[O-].CC(C)[O-].CC(C)[O-].CC(C)[O-],ok
+555-77-1,"2-Chloro-N,N-bis(2-chloroethyl)ethanamine",C6H12Cl3N,[H+].[Cl-].ClCCN(CCCl)CCCl,ok
+56-23-5,Carbon tetrachloride,CCl4,ClC(Cl)(Cl)Cl,ok
+56-38-2,Parathion,C10H14NO5PS,CCO[P](=S)(OCC)Oc1ccc(cc1)[N+]([O-])=O,ok
+57-14-7,"1,1-Dimethylhydrazine",C2H8N2,CN(C)N,ok
+57-74-9,Chlordane,C10H6Cl8,ClC1CC2C(C1Cl)C3(Cl)C(=C(Cl)C2(Cl)C3(Cl)Cl)Cl,ok
+58-89-9,Lindane,C6H6Cl6,ClC1C(Cl)C(Cl)C(Cl)C(Cl)C1Cl,ok
+584-84-9,"Toluene 2,4-diisocyanate",C9H6N2O2,Cc1ccc(cc1N=C=O)N=C=O,ok
+59-05-2,Methotrexate,C20H22N8O5,CN(Cc1cnc2nc(N)nc(N)c2n1)c3ccc(cc3)C(=O)N[C@@H](CCC(O)=O)C(O)=O,ok
+592-34-7,n-Butyl chloroformate,C5H9ClO2,CCCCOC(Cl)=O,ok
+593-53-3,Fluoromethane,CH3F,CF,ok
+594-45-6,Ethanesulfonic acid,C2H6O3S,CC[S]([O-])(=O)=O,ok
+5989-27-5,D-Limonene,C10H16,CC(=C)[C@@H]1CCC(=CC1)C,ok
+60-24-2,2-Mercaptoethanol,C2H6OS,OCCS,ok
+60-29-7,Diethyl ether,C4H10O,CCOCC,ok
+60-34-4,Methylhydrazine,CH6N2,CNN,ok
+6092-54-2,"Carbonochloridic acid, hexyl ester",C7H13ClO2,CCCCCCOC(Cl)=O,ok
+616-38-6,Dimethyl carbonate,C3H6O3,COC(=O)OC,ok
+616-47-7,1-Methylimidazole,C4H6N2,Cn1ccnc1,ok
+62-53-3,Aniline,C6H7N,Nc1ccccc1,ok
+62-75-9,N-Nitrosodimethylamine,C2H6N2O,CN(C)N=O,ok
+623-53-0,"Carbonic acid, ethyl methyl ester",C4H8O3,CCOC(=O)OC,ok
+624-48-6,Dimethyl maleate,C6H8O4,COC(=O)\C=C/C(=O)OC,ok
+624-49-7,Dimethyl fumarate,C6H8O4,COC(=O)\C=C\C(=O)OC,ok
+624-83-9,Methyl isocyanate,C2H3NO,CN=C=O,ok
+628-63-7,Pentyl acetate,C7H14O2,CCCCCOC(C)=O,ok
+630-08-0,Carbon monoxide,CO,[C-]#[O+],ok
+6303-21-5,Phosphinic acid,H3O2P,O[PH2]=O,ok
+63121-00-6,"(SP-4-2)-[rel-(1R,2R)-1,2-Cyclohexanediamine-κN1,κN2][ethanedioato(2-)-κO1,κO2]platinum",C8H14N2O4Pt,[Pt++].NC1CCCCC1N.[O-]C(=O)C([O-])=O,ok
+64-17-5,Ethanol,C2H6O,CCO,ok
+64-18-6,Formic acid,CH2O2,OC=O,ok
+64-19-7,Acetic acid,C2H4O2,CC(O)=O,ok
+64-67-5,Ethyl sulfate (Et2SO4),C4H10O4S,CCO[S](=O)(=O)OCC,ok
+67-56-1,Methanol,CH4O,CO,ok
+67-63-0,Isopropanol,C3H8O,CC(C)O,ok
+67-64-1,Acetone,C3H6O,CC(C)=O,ok
+67-66-3,Chloroform,CHCl3,ClC(Cl)Cl,ok
+67-68-5,Dimethyl sulfoxide,C2H6OS,C[S](C)=O,ok
+68-11-1,Thioglycolic acid,C2H4O2S,OC(=O)CS,ok
+68-12-2,"N,N-Dimethylformamide",C3H7NO,CN(C)C=O,ok
+68131-30-6,"Sulfite liquors and Cooking liquors, green",,,no structure used
+68131-33-9,"Sulfite liquors and Cooking liquors, white",,,no structure used
+68334-30-5,Diesel Fuel,,,no structure used
+68476-30-2,"Fuel oil, No. 2",,,no structure used
+68919-37-9,"Naphtha, petroleum, full-range reformed",,,no structure used
+6923-22-4,Monocrotophos,C7H14NO5P,CNC(=O)\C=C(/C)O[P](=O)(OC)OC,ok
+696-59-3,"Tetrahydro-2,5-dimethoxy-furan",C6H12O3,COC1CCC(OC)O1,ok
+71-23-8,1-Propanol,C3H8O,CCCO,ok
+71-36-3,1-Butanol,C4H10O,CCCCO,ok
+71-41-0,1-Pentanol,C5H12O,CCCCCO,ok
+71-43-2,Benzene,C6H6,c1ccccc1,ok
+71-55-6,"1,1,1-Trichloroethane",C2H3Cl3,CC(Cl)(Cl)Cl,ok
+74-83-9,Methyl bromide,CH3Br,CBr,ok
+74-87-3,Chloromethane,CH3Cl,CCl,ok
+74-88-4,Methyl iodide,CH3I,CI,ok
+74-89-5,Methylamine,CH5N,CN,ok
+74-90-8,Hydrogen cyanide,CHN,C#N,ok
+74-93-1,Methanethiol,CH4S,CS,ok
+74-95-3,Dibromomethane,CH2Br2,BrCBr,ok
+74-98-6,Propane,C3H8,CCC,ok
+7439-97-6,Mercury,Hg,[Hg],ok
+7440-38-2,Arsenic,As,[As],ok
+7446-09-5,Sulfur dioxide,O2S,O=[S]=O,ok
+7446-11-9,Sulfur trioxide,O3S,O=[S](=O)=O,ok
+7452-59-7,"Carbonochloridic acid, octyl ester",C9H17ClO2,CCCCCCCCOC(Cl)=O,ok
+7487-94-7,Mercuric chloride,Cl2Hg,[Cl-].[Cl-].[Hg++],ok
+75-00-3,Chloroethane,C2H5Cl,CCCl,ok
+75-01-4,Vinyl chloride,C2H3Cl,ClC=C,ok
+75-04-7,Ethanamine,C2H7N,CCN,ok
+75-05-8,Acetonitrile,C2H3N,CC#N,ok
+75-07-0,Acetaldehyde,C2H4O,CC=O,ok
+75-08-1,Ethanethiol,C2H6S,CCS,ok
+75-09-2,Dichloromethane,CH2Cl2,ClCCl,ok
+75-15-0,Carbon disulfide,CS2,S=C=S,ok
+75-18-3,Dimethyl sulfide,C2H6S,CSC,ok
+75-21-8,Ethylene oxide,C2H4O,C1CO1,ok
+75-31-0,Isopropylamine,C3H9N,CC(C)N,ok
+75-35-4,"1,1-Dichloroethylene",C2H2Cl2,ClC(Cl)=C,ok
+75-36-5,Acetyl chloride,C2H3ClO,CC(Cl)=O,ok
+75-44-5,Phosgene,CCl2O,ClC(Cl)=O,ok
+75-46-7,Trifluoromethane,CHF3,FC(F)F,ok
+75-50-3,Trimethylamine,C3H9N,CN(C)C,ok
+75-52-5,Nitromethane,CH3NO2,C[N+]([O-])=O,ok
+75-55-8,Propyleneimine,C3H7N,CC1CN1,ok
+75-56-9,"(+/-)-1,2-Propylene oxide",C3H6O,CC1CO1,ok
+75-59-2,Tetramethylammonium hydroxide,C4H13NO,[OH-].C[N+](C)(C)C,ok
+75-64-9,tert-Butylamine,C4H11N,CC(C)(C)N,ok
+75-65-0,tert-Butyl alcohol,C4H10O,CC(C)(C)O,ok
+75-73-0,Carbon tetrafluoride,CF4,FC(F)(F)F,ok
+75-75-2,Methanesulfonic acid,CH4O3S,C[S](O)(=O)=O,ok
+75-78-5,Dimethyldichlorosilane,C2H6Cl2Si,C[Si](C)(Cl)Cl,ok
+75-79-6,Methyltrichlorosilane,CH3Cl3Si,C[Si](Cl)(Cl)Cl,ok
+75-85-4,2-Methyl-2-butanol,C5H12O,CCC(C)(C)O,ok
+75-86-5,2-Hydroxy-2-methylpropanenitrile,C4H7NO,CC(C)(O)C#N,ok
+75-89-8,"2,2,2-Trifluoroethanol",C2H3F3O,OCC(F)(F)F,ok
+75-91-2,tert-Butyl hydroperoxide,C4H10O2,CC(C)(C)OO,ok
+75-94-5,Trichloroethenylsilane,C2H3Cl3Si,Cl[Si](Cl)(Cl)C=C,ok
+75-98-9,"2,2-Dimethylpropanoic acid",C5H10O2,CC(C)(C)C(O)=O,ok
+7550-45-0,Titanium tetrachloride,Cl4Ti,[Cl-].[Cl-].[Cl-].[Cl-].[Ti+4],ok
+7553-56-2,Iodine,I2,II,ok
+76-03-9,Trichloroacetic acid,C2HCl3O2,OC(=O)C(Cl)(Cl)Cl,ok
+76-05-1,Trifluoroacetic acid,C2HF3O2,OC(=O)C(F)(F)F,ok
+76-06-2,Trichloronitromethane,CCl3NO2,[O-][N+](=O)C(Cl)(Cl)Cl,ok
+76-13-1,"1,1,2-Trichloro-1,2,2-trifluoroethane",C2Cl3F3,FC(F)(Cl)C(F)(Cl)Cl,ok
+76-16-4,Perfluoroethane,C2F6,FC(F)(F)C(F)(F)F,ok
+7601-90-3,Perchloric acid,ClHO4,O[Cl](=O)(=O)=O,ok
+7631-90-5,Sodium bisulfite,HNaO3S,[Na+].[O-][S]([O-])=O,ok
+7637-07-2,Boron trifluoride,BF3,FB(F)F,ok
+7646-85-7,Zinc chloride,Cl2Zn,[Cl-].[Cl-].[Zn++],ok
+7647-01-0,Hydrochloric acid,ClH,[H+].[Cl-],ok
+7647-18-9,Antimony pentachloride,Cl5Sb,[Cl]|[Sb](|[Cl])(|[Cl])(|[Cl])|[Cl],ok
+7663-39-3,,,,no CompTox record
+7664-38-2,Phosphoric acid,H3O4P,O[P](O)(O)=O,ok
+7664-39-3,Hydrogen fluoride,FH,[H+].[F-],ok
+7664-41-7,Ammonia gas,H3N,N,ok
+7664-93-9,Sulfuric acid,H2O4S,O[S](O)(=O)=O,ok
+7681-38-1,Sodium hydrogen sulfate,HNaO4S,[Na+].O[S]([O-])(=O)=O,ok
+7681-49-4,Sodium fluoride,FNa,[F-].[Na+],ok
+7681-52-9,Sodium hypochlorite,ClNaO,[Na+].[O-]Cl,ok
+7681-57-4,Sodium metabisulfite,Na2O5S2,[Na+].[Na+].[O-][S](=O)O[S]([O-])=O,ok
+7697-37-2,Nitric acid,HNO3,O[N+]([O-])=O,ok
+7699-45-8,Zinc bromide,Br2Zn,[Zn++].[Br-].[Br-],ok
+77-78-1,Dimethyl sulfate,C2H6O4S,CO[S](=O)(=O)OC,ok
+77-81-6,Tabun,C5H11N2O2P,CCO[P](=O)(C#N)N(C)C,ok
+77-92-9,Citric acid,C6H8O7,OC(=O)CC(O)(CC(O)=O)C(O)=O,ok
+77-98-5,Tetraethylammonium hydroxide,C8H21NO,[OH-].CC[N+](CC)(CC)CC,ok
+7705-08-0,Ferric chloride,Cl3Fe,[Cl-].[Cl-].[Cl-].[Fe+3],ok
+7719-09-7,Thionyl chloride,Cl2OS,Cl[S](Cl)=O,ok
+7719-12-2,Phosphorous trichloride,Cl3P,ClP(Cl)Cl,ok
+7722-84-1,Hydrogen peroxide,H2O2,OO,ok
+7726-95-6,Diatomic bromine,Br2,[Br-],ok
+7757-83-7,Sodium sulfite,Na2O3S,O.O.O.O.O.O.O.[Na+].[Na+].[O-][S]([O-])=O,ok
+7758-94-3,Ferrous chloride,Cl2Fe,[Cl-].[Cl-].[Fe++],ok
+7775-09-9,Sodium chlorate,ClNaO3,[Na+].[O-][Cl](=O)=O,ok
+7782-41-4,Fluorine,F2,FF,ok
+7782-50-5,Chlorine,Cl2,ClCl,ok
+7783-06-4,Hydrogen sulfide,H2S,S,ok
+7783-07-5,Hydrogen selenide,H2Se,[Se],ok
+7783-54-2,Nitrogen trifluoride,F3N,FN(F)F,ok
+7783-82-6,Tungsten hexafluoride,F6W,F[W](F)(F)(F)(F)F,ok
+7784-24-9,"Alum, potassium",AlH24KO20S2,O.O.O.O.O.O.O.O.O.O.O.O.[Al+3].[K+].[O-][S]([O-])(=O)=O.[O-][S]([O-])(=O)=O,ok
+7784-34-1,Arsenous trichloride,AsCl3,Cl[As](Cl)Cl,ok
+7784-42-1,Arsine,AsH3,[As],ok
+7787-71-5,Bromine trifluoride,BrF3,F[Br](F)F,ok
+7789-00-6,Potassium chromate(VI),CrK2O4,[K+].[K+].[O-][Cr]([O-])(=O)=O,ok
+7789-21-1,Fluorosulfonic acid,FHO3S,O[S](F)(=O)=O,ok
+7789-30-2,Bromine pentafluoride,BrF5,F[Br](F)(F)(F)F,ok
+7790-91-2,Chlorine trifluoride,ClF3,F[Cl](F)F,ok
+7790-94-5,Chlorosulfuric acid,ClHO3S,O[S](Cl)(=O)=O,ok
+7791-25-5,Sulfuryl chloride,Cl2O2S,Cl[S](Cl)(=O)=O,ok
+78-10-4,Tetraethyl orthosilicate,C8H20O4Si,CCO[Si](OCC)(OCC)OCC,ok
+78-88-6,"2,3-Dichloro-1-propene",C3H4Cl2,ClCC(Cl)=C,ok
+78-93-3,Methyl ethyl ketone,C4H8O,CCC(C)=O,ok
+78-94-4,Methyl vinyl ketone,C4H6O,CC(=O)C=C,ok
+78-95-5,1-Chloropropan-2-one,C3H5ClO,CC(=O)CCl,ok
+7803-51-2,Phosphine,H3P,P,ok
+7803-62-5,Silane,H4Si,[Si],ok
+79-00-5,"1,1,2-Trichloroethane",C2H3Cl3,ClCC(Cl)Cl,ok
+79-01-6,Trichloroethylene,C2HCl3,ClC=C(Cl)Cl,ok
+79-04-9,Chloroacetyl chloride,C2H2Cl2O,ClCC(Cl)=O,ok
+79-06-1,Acrylamide,C3H5NO,NC(=O)C=C,ok
+79-09-4,Propionic acid,C3H6O2,CCC(O)=O,ok
+79-10-7,Acrylic acid,C3H4O2,OC(=O)C=C,ok
+79-11-8,Chloroacetic acid,C2H3ClO2,OC(=O)CCl,ok
+79-14-1,Glycolic acid,C2H4O3,OCC(O)=O,ok
+79-20-9,Methyl acetate,C3H6O2,COC(C)=O,ok
+79-21-0,Peracetic acid,C2H4O3,CC(=O)OO,ok
+79-22-1,Methyl chlorocarbonate,C2H3ClO2,COC(Cl)=O,ok
+79-34-5,"1,1,2,2-Tetrachloroethane",C2H2Cl4,ClC(Cl)C(Cl)Cl,ok
+79-36-7,Dichloroacetyl chloride,C2HCl3O,ClC(Cl)C(Cl)=O,ok
+79-41-4,Methacrylic acid,C4H6O2,CC(=C)C(O)=O,ok
+79-46-9,2-Nitropropane,C3H7NO2,CC(C)[N+]([O-])=O,ok
+79-95-8,"2,2',6,6'-Tetrachlorobisphenol A",C15H12Cl4O2,CC(C)(c1cc(Cl)c(O)c(Cl)c1)c2cc(Cl)c(O)c(Cl)c2,ok
+80-15-9,Cumene hydroperoxide,C9H12O2,CC(C)(OO)c1ccccc1,ok
+80-62-6,Methyl methacrylate,C5H8O2,COC(=O)C(C)=C,ok
+8001-58-9,Creosote,,,no structure used
+8002-74-2,Hydrocarbon waxes,,,no structure used
+8006-61-9,Natural gasoline,,,no structure used
+8008-20-6,Kerosine,,,no structure used
+8014-95-7,Fuming sulfuric acid,,O[S](O)(=O)=O.O=[S](=O)=O,no reference formula
+8030-30-6,Naphtha,,,no structure used
+8052-41-3,Stoddard solvent,,,no structure used
+811-97-2,"1,1,1,2-Tetrafluoroethane",C2H2F4,FCC(F)(F)F,ok
+814-68-6,Acrylyl chloride,C3H3ClO,ClC(=O)C=C,ok
+822-06-0,"1,6-Diisocyanatohexane",C8H12N2O2,O=C=NCCCCCCN=C=O,ok
+84-74-2,"Dibutyl 1,2-benzenedicarboxylate",C16H22O4,CCCCOC(=O)c1ccccc1C(=O)OCCCC,ok
+85-00-7,Diquat dibromide,C12H12Br2N2,[Br-].[Br-].C1C[n+]2ccccc2c3cccc[n+]13,ok
+85-44-9,Phthalic anhydride,C8H4O3,O=C1OC(=O)c2ccccc12,ok
+86290-81-5,Gasoline,,,no structure used
+868-85-9,Dimethyl phosphonate,C2H7O3P,CO[PH](=O)OC,ok
+87-68-3,"Hexachloro-1,3-butadiene",C4Cl6,ClC(Cl)=C(Cl)C(Cl)=C(Cl)Cl,ok
+872-50-4,N-Methyl-2-pyrrolidone,C5H9NO,CN1CCCC1=O,ok
+88-12-0,Vinylpyrrolidone,C6H9NO,C=CN1CCCC1=O,ok
+88-72-2,2-Nitrotoluene,C7H7NO2,Cc1ccccc1[N+]([O-])=O,ok
+88-73-3,1-Chloro-2-nitrobenzene,C6H4ClNO2,[O-][N+](=O)c1ccccc1Cl,ok
+88-75-5,2-Nitrophenol,C6H5NO3,Oc1ccccc1[N+]([O-])=O,ok
+9016-87-9,Polymethylene polyphenyl polyisocyanate,,,no structure used
+91-20-3,Naphthalene,C10H8,c1ccc2ccccc2c1,ok
+91-66-7,"N,N-Diethylaniline",C10H15N,CCN(CC)c1ccccc1,ok
+91-67-8,"N,N-Diethyl-m-toluidine",C11H17N,CCN(CC)c1cccc(C)c1,ok
+92-67-1,4-Biphenylamine,C12H11N,Nc1ccc(cc1)c2ccccc2,ok
+92-87-5,"4,4′-Diamino-1,1′-biphenyl",C12H12N2,Nc1ccc(cc1)c2ccc(N)cc2,ok
+920-37-6,2-Chloroacrylonitrile,C3H2ClN,ClC(=C)C#N,ok
+921-03-9,"1,1,3-Trichloropropanone",C3H3Cl3O,ClCC(=O)C(Cl)Cl,ok
+935-92-2,"2,5-Cyclohexadiene-1,4-dione, 2,3,5-trimethyl-",C9H10O2,CC1=CC(=O)C(=C(C)C1=O)C,ok
+94239-04-0,2-Fluoro-6-(trifluoromethyl)pyridine,C6H3F4N,Fc1cccc(n1)C(F)(F)F,ok
+95-47-6,o-Xylene,C8H10,Cc1ccccc1C,ok
+95-48-7,o-Cresol,C7H8O,Cc1ccccc1O,ok
+95-49-8,2-Chlorotoluene,C7H7Cl,Cc1ccccc1Cl,ok
+95-50-1,"1,2-Dichlorobenzene",C6H4Cl2,Clc1ccccc1Cl,ok
+95-53-4,2-Methylaniline,C7H9N,Cc1ccccc1N,ok
+95-68-1,"2,4-Dimethylaniline",C8H11N,Cc1ccc(N)c(C)c1,ok
+95-76-1,"3,4-Dichloroaniline",C6H5Cl2N,Nc1ccc(Cl)c(Cl)c1,ok
+95058-81-4,Gemcitabine,C9H11F2N3O4,NC1=NC(=O)N(C=C1)[C@@H]2O[C@H](CO)[C@@H](O)C2(F)F,ok
+96-24-2,"3-Chloro-1,2-propanediol",C3H7ClO2,OCC(O)CCl,ok
+96-29-7,2-Butanone oxime,C4H9NO,CC\C(C)=N\O,ok
+96-33-3,Methyl acrylate,C4H6O2,COC(=O)C=C,ok
+96-47-9,2-Methyltetrahydrofuran,C5H10O,CC1CCCO1,ok
+96-49-1,"1,3-Dioxolan-2-one",C3H4O3,O=C1OCCO1,ok
+96-64-0,Soman,C7H16FO2P,CC(O[P](C)(F)=O)C(C)(C)C,ok
+96-80-0,,,,"printed CAS superseded, structure not used"
+98-01-1,Furfural,C5H4O2,O=Cc1occc1,ok
+98-09-9,Benzenesulfonyl chloride,C6H5ClO2S,Cl[S](=O)(=O)c1ccccc1,ok
+98-13-5,Trichlorophenylsilane,C6H5Cl3Si,Cl[Si](Cl)(Cl)c1ccccc1,ok
+98-29-3,4-tert-Butylcatechol,C10H14O2,CC(C)(C)c1ccc(O)c(O)c1,ok
+98-82-8,Cumene,C9H12,CC(C)c1ccccc1,ok
+98-83-9,alpha-Methylstyrene,C9H10,CC(=C)c1ccccc1,ok
+98-85-1,alpha-Methylbenzyl alcohol,C8H10O,CC(O)c1ccccc1,ok
+98-88-4,Benzoyl chloride,C7H5ClO,ClC(=O)c1ccccc1,ok
+98-95-3,Nitrobenzene,C6H5NO2,[O-][N+](=O)c1ccccc1,ok
+99-63-8,"1,3-Benzenedicarbonyl dichloride",C8H4Cl2O2,ClC(=O)c1cccc(c1)C(Cl)=O,ok
+999-97-3,Hexamethyldisilazane,C6H19NSi2,C[Si](C)(C)N[Si](C)(C)C,ok
+68476-30-2,Fuel oil,,name resolves to 1943620-39-0 (Fuel oils),NAME-CAS DIFFERS
+108-94-1,Hexanone,,name resolves to 30637-87-7 (Hexanone),NAME-CAS DIFFERS
+8052-41-3,Low boiling point naphtha - unspecified,,name resolves to 64742-95-6 (Light aromatic solvent naphtha (petroleum)),NAME-CAS DIFFERS
+123-73-9,Propylene aldehyde,,name resolves to 4170-30-3 (Crotonaldehyde),NAME-CAS DIFFERS
+25136-40-9,Doxorubicin HCl (2 mg/ml),,name resolves to 25316-40-9 (Doxorubicin hydrochloride),NAME-CAS DIFFERS
+50-07-7,Mitomycin (0.5 mg/ml),,name resolves to 1404-00-8 (Mitomycin),NAME-CAS DIFFERS
+63121-00-6,Oxaliplatin (5 mg/ml),,name resolves to 61825-94-3 (Oxaliplatin),NAME-CAS DIFFERS
+110-80-5,Cellosolve acetate,,name resolves to 111-15-9 (Ethylene glycol monoethyl ether acetate),NAME-CAS DIFFERS
+1336-21-6,Ammonia (liquid - 33°c),,name resolves to 7664-41-7 (Ammonia gas),NAME-CAS DIFFERS
+3377-92-2,Pivalic Acid,,"name resolves to 75-98-9 (2,2-Dimethylpropanoic acid)",NAME-CAS DIFFERS
+10049-06-6,Titanium Chloride,,name resolves to 7550-45-0 (Titanium tetrachloride),NAME-CAS DIFFERS
+96-80-0,2-Aminoethanol (98wt%),,name resolves to 141-43-5 (Ethanolamine),NAME-CAS DIFFERS
+7663-39-3,Hydrofluoric Acid 60%,,name resolves to 7664-39-3 (Hydrogen fluoride),NAME-CAS DIFFERS
+75-59-2,Hydroxide (Sat’d),,name resolves to 14280-30-9 (Hydroxide),NAME-CAS DIFFERS

@@ -105,4 +105,4 @@ a2.set_title("(b)  Neither ranking orders agent outcomes",
 a2.text(0.0,1.045,"Z300 holds more battery and more charted chemicals than Z200, yet only Z300 breaks through on lewisite",
         transform=a2.transAxes,fontsize=7.4,color="#666",ha="left",va="bottom")
 for sp in ("top","right"): a2.spines[sp].set_visible(False)
-fig.savefig("F3_agent_gap.png",dpi=200); print("ok")
+fig.savefig("F3_agent_gap.png",dpi=600,facecolor="white",transparent=False); print("ok")

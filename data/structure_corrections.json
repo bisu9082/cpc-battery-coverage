@@ -1,0 +1,14 @@
+{
+ "_note": "Structures that replace the CAS resolver output. Each was checked against the EPA CompTox Chemicals Dashboard record for the same CAS number (src/verify_structures.py). Six are cases where the resolver returned a salt or hydrate of the named compound (1493-13-6, 123-75-1, 2682-20-4, 2855-13-2, 7758-94-3, 12125-01-8); two are phosphorus acids returned in a charged form that hides the phosphoryl group (6303-21-5, 868-85-9); the last three are compounds introduced by the name-CAS reconciliation in data/name_cas_conflicts.csv.",
+ "1493-13-6": "OS(=O)(=O)C(F)(F)F",
+ "123-75-1": "C1CCNC1",
+ "2682-20-4": "CN1SC=CC1=O",
+ "2855-13-2": "CC1(C)CC(N)CC(C)(CN)C1",
+ "7758-94-3": "[Cl-].[Cl-].[Fe++]",
+ "12125-01-8": "[NH4+].[F-]",
+ "108-39-4": "Cc1cccc(O)c1",
+ "75-98-9": "CC(C)(C)C(O)=O",
+ "25316-40-9": "Cl.COc1cccc2C(=O)c3c(O)c4C[C@](O)(C[C@H](O[C@H]5C[C@H](N)[C@H](O)[C@H](C)O5)c4c(O)c3C(=O)c12)C(=O)CO",
+ "6303-21-5": "O[PH2]=O",
+ "868-85-9": "CO[PH](=O)OC"
+}

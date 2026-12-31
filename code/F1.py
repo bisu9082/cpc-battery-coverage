@@ -36,7 +36,7 @@ def grid(ax,colnames,member,present,showy,xlab,fs):
         y=n-1-i
         for j,c in enumerate(colnames):
             if not present(s,c):
-                ax.add_patch(mp.Rectangle((j,y),1,1,fc=GRY,ec="white",lw=1.4)); continue
+                ax.add_patch(mp.Rectangle((j,y),1,1,fc="white",ec="#d4d4d4",lw=0.6)); continue
             ax.add_patch(mp.Rectangle((j,y),1,1,fc=BLU if member(c) else RED,ec="white",lw=1.4))
     ax.set_xlim(0,len(colnames)); ax.set_ylim(0,n)
     ax.set_xticks([j+.5 for j in range(len(colnames))])
@@ -68,7 +68,7 @@ for ax,colnames in ((a1,els),(a2,cols)):
 
 h=[mp.Patch(fc=BLU,label="present in agent, and in the 21-chemical battery"),
    mp.Patch(fc=RED,label="present in agent, absent from the battery"),
-   mp.Patch(fc=GRY,label="not present in this agent")]
+   mp.Patch(fc="white",ec="#bdbdbd",lw=0.6,label="not present in this agent")]
 a1.legend(handles=h,fontsize=7.2,frameon=False,ncol=3,loc="upper center",
           bbox_to_anchor=(1.16,-0.245))
 
@@ -122,5 +122,5 @@ lg=a4.legend(handles=h4,fontsize=6.8,frameon=False,loc="upper right",
 lg.get_title().set_fontsize(6.8); lg.get_title().set_color("#555")
 a4.set_title("(d)  Distance does not track the gap",
              loc="left",fontsize=9.3,fontweight="bold",pad=8)
-fig.savefig("F1_coverage.png",dpi=200)
+fig.savefig("F1_coverage.png",dpi=600,facecolor="white",transparent=False)
 print("cov",cov); print("mis",mis)

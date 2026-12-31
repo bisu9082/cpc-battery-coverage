@@ -83,7 +83,7 @@ a2.set_xlabel("Substances carrying the feature (all sets)")
 a2.set_xlim(0,max(t[1] for t in items)*1.20); a2.grid(axis="x",alpha=.25,lw=.6)
 for s in ("top","right"): a2.spines[s].set_visible(False)
 a2.set_title("(c)  What the battery does not contain",loc="left",fontsize=9.2,fontweight="bold",pad=16)
-fig.savefig("F5_scope.png",dpi=200)
+fig.savefig("F5_scope.png",dpi=600,facecolor="white",transparent=False)
 for lab,r in sets:
     n=len(r); o=((r.me>0)|(r.mg>0)).sum()
     print(f"{lab.replace(chr(10),' '):32s} n={n:4d}  밖={o:4d} ({o/n:.0%})")

@@ -73,17 +73,17 @@ for ag in ags:
     d=res[ag]['1440']; aware.append(1-d['S'] if d['S'] is not None else 0); effn.append(d['eff_n'])
 x=np.arange(len(ags)); w=.36
 a2.bar(x-w/2,naive,w,color='#9fb8cc',edgecolor='black',lw=.6,label='naive: pool every “>limit” as a pass')
-a2.bar(x+w/2,aware,w,color='#b03030',edgecolor='black',lw=.6,label='censoring-aware at the 24 h horizon')
+a2.bar(x+w/2,aware,w,color='#b03030',edgecolor='black',lw=.6,label='pairs informative at the 24 h horizon')
 for i,(nv,aw,e,nn) in enumerate(zip(naive,aware,effn,nom)):
     if aw>nv: a2.annotate("",xy=(i+w/2,aw+.03),xytext=(i-w/2,nv+.03),
         arrowprops=dict(arrowstyle="->",color="#b03030",lw=1.1,connectionstyle="arc3,rad=-0.3"))
     a2.text(i,-0.085,f"n {nn}→{e}",ha='center',fontsize=6.8,color='#555')
 a2.set_xticks(x); a2.set_xticklabels([SH[a] for a in ags],fontsize=8.6,fontweight='bold')
-a2.set_ylabel("Estimated breakthrough rate")
+a2.set_ylabel("Breakthrough fraction")
 a2.set_ylim(-0.14,1.0)
 a2.legend(fontsize=7.2,frameon=False,loc='upper right')
 a2.set_title("(b)  Pooling without the horizon understates breakthrough",
              loc="left",fontsize=9.2,fontweight="bold",pad=8)
 a2.grid(axis='y',alpha=.25,lw=.6)
 for s in ('top','right'): a2.spines[s].set_visible(False)
-fig.savefig("F2_censoring.png",dpi=200); print("ok")
+fig.savefig("F2_censoring.png",dpi=600,facecolor="white",transparent=False); print("ok")

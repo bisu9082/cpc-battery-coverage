@@ -1,6 +1,15 @@
 # Coverage limits of the standard permeation test batteries for chemical protective clothing
 
-Supporting data and code. Sources retrieved 2026-12-23; analysis as of 2026-12-24.
+Supporting data and code. Sources retrieved 2026-12-23; structures checked against the EPA CompTox Chemicals Dashboard on 2026-12-31.
+
+## Version 1.0.1
+
+Every structure was checked against an independent record. Eight structures returned by
+the CAS resolver were replaced (six salts or hydrates of the named compound, two phosphorus
+acids returned in a charged form), and six chart entries whose printed name and printed CAS
+number identify different substances now follow the name. The share of charted chemicals
+outside the battery is unchanged at 123 of 385; its split is 81 element only, 29 group only,
+13 both, and the count under the wider vocabulary is 226. Distinct CAS numbers: 421.
 
 ## What is here and what is not
 
@@ -17,6 +26,10 @@ are few and each is traceable to a single table entry.
 |---|---|
 | smiles_all.json, smiles_panel.json | structures resolved from CAS numbers (NCI CADD resolver) |
 | manual_structures.json | four structures assigned by hand where the resolver returned nothing |
+| structure_corrections.json | structures that override resolver output, with the reason |
+| name_cas_conflicts.csv | chart entries whose printed name and CAS number disagree, and the CAS number used |
+| structure_check.csv | result of the check of every structure and chart name against the CompTox Dashboard |
+| comptox_cas_check.json, comptox_name_check.json | cached Dashboard responses behind that check |
 | fgroups.json | the 22 functional-group patterns and group membership of battery and agents |
 | coverage.json | battery-referenced nearest-neighbour distances and threshold |
 | scope423.csv | element and group audit of the 385 charted chemicals |
@@ -35,7 +48,9 @@ explicit; structures RDKit will not sanitise are parsed without sanitisation. Fo
 model descriptors the largest fragment is used.
 
 `fetch_all.py`, `parse_dupont_guide.py`, `parse_kappler.py` and `build_dataset.py` retrieve the
-source documents and extract the permeation records from them. `k_clean.py` builds the Kappler set and excludes rows labelled as liquid penetration.
+source documents and extract the permeation records from them; `reconcile_cas.py` then applies
+`name_cas_conflicts.csv`. `verify_structures.py` repeats the check against the CompTox Dashboard.
+`make_si.py` writes the supplementary tables from the data. `k_clean.py` builds the Kappler set and excludes rows labelled as liquid penetration.
 `aft.py` fits the Weibull model, `aft_sensitivity.py` repeats it across penalties, and
 `coverage_sensitivity.py` repeats the audit with the wider vocabulary, with unit checks
 for each added pattern. `F1.py` to `F5.py` draw the figures.

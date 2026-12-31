@@ -27,9 +27,11 @@ PAT = [(n, Chem.MolFromSmarts(s)) for n, s in FG]
 
 import json as _json, os as _os
 def load_structures(root='data'):
-    """Resolver output, the battery panel, and the hand-assigned structures."""
+    """Resolver output, the battery panel, the hand-assigned structures, and
+    the corrections that override resolver output (loaded last)."""
     A = {}
-    for f in ('smiles_all.json', 'smiles_panel.json', 'manual_structures.json'):
+    for f in ('smiles_all.json', 'smiles_panel.json', 'manual_structures.json',
+              'structure_corrections.json'):
         fp = _os.path.join(root, f)
         if _os.path.exists(fp):
             A.update({k: v for k, v in _json.load(open(fp)).items() if not k.startswith('_') and isinstance(v, str) and v})
