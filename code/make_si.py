@@ -105,7 +105,8 @@ rows.sort(key=lambda r:(r[0]=="none",r[0],r[1],r[2].lower()))
 W(r"""\begin{longtable}{p{6.2cm}lp{2.4cm}p{4.2cm}}
 \caption{The """+str(len(rows))+r""" charted chemicals, of 385, that carry an element or a functional
 group absent from the ASTM F1001 battery (22-pattern vocabulary). Names are
-as the manufacturers chart them. Ordered by absent element, then by absent
+as the manufacturers chart them. CAS numbers are those used in the audit;
+for the six chart entries of Table~S9 they differ from the number printed. Ordered by absent element, then by absent
 group.}\label{tab:s4}\\
 \toprule Chemical & CAS & Absent el. & Absent groups\\ \midrule \endfirsthead
 \toprule Chemical & CAS & Absent el. & Absent groups\\ \midrule \endhead
