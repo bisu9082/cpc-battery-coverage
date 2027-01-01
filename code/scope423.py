@@ -1,4 +1,4 @@
-import json,sys,pandas as pd; sys.path.insert(0,'src')
+import json,sys,pandas as pd; sys.path.insert(0,'code')
 from chem import prepare,feats,load_structures
 PANEL=["67-64-1","75-05-8","75-15-0","75-09-2","109-89-7","141-78-6","110-54-3","67-56-1",
  "1310-73-2","7664-93-9","109-99-9","108-88-3","7664-41-7","7782-50-5","7647-01-0",
@@ -18,5 +18,5 @@ for c in cas:
                      el=" ".join(sorted(e-bel)),gr=";".join(sorted(g-bgr))))
 r=pd.DataFrame(rows); r.to_csv('data/scope423.csv',index=False)
 n=len(r); out=((r.miss_el>0)|(r.miss_gr>0)).sum()
-print(f"차트 물질 {n}종, 배터리 밖 {out} ({out/n:.1%})")
-print(f"  원소만 {((r.miss_el>0)&(r.miss_gr==0)).sum()}  작용기만 {((r.miss_el==0)&(r.miss_gr>0)).sum()}  둘다 {((r.miss_el>0)&(r.miss_gr>0)).sum()}")
+print(f"charted chemicals {n}, outside the battery {out} ({out/n:.1%})")
+print(f"  element only {((r.miss_el>0)&(r.miss_gr==0)).sum()}  group only {((r.miss_el==0)&(r.miss_gr>0)).sum()}  both {((r.miss_el>0)&(r.miss_gr>0)).sum()}")

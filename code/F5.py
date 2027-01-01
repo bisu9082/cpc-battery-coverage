@@ -1,5 +1,5 @@
 import json,sys,pandas as pd,numpy as np,matplotlib;matplotlib.use("Agg")
-sys.path.insert(0,"src")
+sys.path.insert(0,"code")
 import matplotlib.pyplot as plt, matplotlib.patches as mp
 from collections import Counter
 from chem import prepare, feats, load_structures
@@ -86,4 +86,4 @@ a2.set_title("(c)  What the battery does not contain",loc="left",fontsize=9.2,fo
 fig.savefig("F5_scope.png",dpi=600,facecolor="white",transparent=False)
 for lab,r in sets:
     n=len(r); o=((r.me>0)|(r.mg>0)).sum()
-    print(f"{lab.replace(chr(10),' '):32s} n={n:4d}  밖={o:4d} ({o/n:.0%})")
+    print(f"{lab.replace(chr(10),' '):32s} n={n:4d}  outside={o:4d} ({o/n:.0%})")

@@ -1,0 +1,140 @@
+{
+ "Lewisite (L)": {
+  "n": 6,
+  "events": 3,
+  "naive": 0.5,
+  "480": {
+   "F": 0.3333,
+   "F_upper": 0.3333,
+   "n_tested": 6,
+   "n_known": 6
+  },
+  "1440": {
+   "F": 0.6667,
+   "F_upper": 0.6667,
+   "n_tested": 3,
+   "n_known": 4
+  },
+  "2880": {
+   "F": null,
+   "F_upper": null,
+   "n_tested": 0,
+   "n_known": 3
+  }
+ },
+ "Mustard (HD)": {
+  "n": 7,
+  "events": 2,
+  "naive": 0.2857142857142857,
+  "480": {
+   "F": 0.1429,
+   "F_upper": 0.1429,
+   "n_tested": 7,
+   "n_known": 7
+  },
+  "1440": {
+   "F": 0.3571,
+   "F_upper": 0.3571,
+   "n_tested": 4,
+   "n_known": 5
+  },
+  "2880": {
+   "F": 0.3571,
+   "F_upper": 0.3571,
+   "n_tested": 1,
+   "n_known": 3
+  }
+ },
+ "Sarin (GB)": {
+  "n": 7,
+  "events": 0,
+  "naive": 0.0,
+  "480": {
+   "F": 0,
+   "F_upper": 0,
+   "n_tested": 7,
+   "n_known": 7
+  },
+  "1440": {
+   "F": 0,
+   "F_upper": 0,
+   "n_tested": 4,
+   "n_known": 4
+  },
+  "2880": {
+   "F": 0,
+   "F_upper": 0,
+   "n_tested": 1,
+   "n_known": 1
+  }
+ },
+ "Soman (GD)": {
+  "n": 4,
+  "events": 0,
+  "naive": 0.0,
+  "480": {
+   "F": 0,
+   "F_upper": 0,
+   "n_tested": 3,
+   "n_known": 3
+  },
+  "1440": {
+   "F": 0,
+   "F_upper": 0,
+   "n_tested": 3,
+   "n_known": 3
+  },
+  "2880": {
+   "F": 0,
+   "F_upper": 0,
+   "n_tested": 1,
+   "n_known": 1
+  }
+ },
+ "Tabun (GA)": {
+  "n": 2,
+  "events": 0,
+  "naive": 0.0,
+  "480": {
+   "F": 0,
+   "F_upper": 0,
+   "n_tested": 2,
+   "n_known": 2
+  },
+  "1440": {
+   "F": 0,
+   "F_upper": 0,
+   "n_tested": 2,
+   "n_known": 2
+  },
+  "2880": {
+   "F": null,
+   "F_upper": null,
+   "n_tested": 0,
+   "n_known": 0
+  }
+ },
+ "VX": {
+  "n": 6,
+  "events": 0,
+  "naive": 0.0,
+  "480": {
+   "F": 0,
+   "F_upper": 0,
+   "n_tested": 6,
+   "n_known": 6
+  },
+  "1440": {
+   "F": 0,
+   "F_upper": 0,
+   "n_tested": 4,
+   "n_known": 4
+  },
+  "2880": {
+   "F": 0,
+   "F_upper": 0,
+   "n_tested": 1,
+   "n_known": 1
+  }
+ }
+}

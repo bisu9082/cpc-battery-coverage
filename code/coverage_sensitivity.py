@@ -1,7 +1,7 @@
 """Sensitivity of the coverage audit to the functional-group vocabulary.
 Adds 14 patterns to the 22 of chem.py and recomputes the share outside the F1001 battery."""
 import sys, json, pandas as pd
-sys.path.insert(0,'src'); import chem
+sys.path.insert(0,'code'); import chem
 from rdkit import Chem, RDLogger; RDLogger.DisableLog('rdApp.*')
 EXTRA={
  "Aldehyde":"[CX3;H1,H2;!$(C-[N,O,S])]=[OX1]",

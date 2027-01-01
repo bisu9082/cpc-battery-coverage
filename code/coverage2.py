@@ -3,7 +3,7 @@ warnings.filterwarnings("ignore")
 from rdkit import Chem,RDLogger
 from rdkit.Chem import Descriptors,Crippen,rdMolDescriptors
 RDLogger.DisableLog('rdApp.*')
-exec(open("src/coverage.py").read().split("cp=\"data/smiles_panel.json\"")[0])
+exec(open("code/coverage.py").read().split("cp=\"data/smiles_panel.json\"")[0])
 cache=json.load(open("data/smiles_panel.json"))
 def feats(s):
     m=Chem.MolFromSmiles(s)

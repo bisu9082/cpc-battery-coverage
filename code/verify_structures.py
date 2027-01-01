@@ -9,7 +9,7 @@ data/comptox_cas_check.json and data/comptox_name_check.json; delete them to
 query again.  Output: data/structure_check.csv.
 """
 import json,re,sys,os,time,subprocess,urllib.parse,pandas as pd
-sys.path.insert(0,'src')
+sys.path.insert(0,'code')
 from chem import prepare,feats,load_structures
 from rdkit import Chem
 B='https://comptox.epa.gov/dashboard-api/ccdapp1/search/chemical/equal-with-detail/'

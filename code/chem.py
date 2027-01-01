@@ -21,8 +21,8 @@ FG = [("Thioether","[#6][SX2][#6]"),("Thiocarbonyl","[SX1]=[CX2]=[SX1]"),
  ("P-S","[PX4][SX2]"),("P-N","[PX4][NX3]"),("Organoarsenical","[#6][As]"),
  ("Nitrile","[NX1]#[CX2]"),("Tertiary amine","[NX3;H0;!$(N[#6]=[O,N,S])]([#6])([#6])[#6]"),
  ("Alcohol","[OX2H][CX4]"),("Ketone","[#6][CX3](=O)[#6]"),("Ester","[CX3](=O)[OX2][#6]"),
- ("Carboxylic acid","[CX3](=O)[OX2H1]"),("Ether","[OD2]([#6])[#6]"),("Aromatic ring","a1aaaaa1"),
- ("Nitro","[NX3](=O)=O"),("Amide","[CX3](=[OX1])[NX3]"),("Epoxide","C1OC1"),("Alkene","[CX3]=[CX3]")]
+ ("Carboxylic acid","[CX3](=O)[OX2H1]"),("Ether","[OD2]([#6;!$([#6]=[O,S,N])])[#6;!$([#6]=[O,S,N])]"),("Aromatic ring","a1aaaaa1"),
+ ("Nitro","[$([NX3](=O)(=O)[#6]),$([NX3+](=O)([O-])[#6])]"),("Amide","[CX3](=[OX1])[NX3]"),("Epoxide","C1OC1"),("Alkene","[CX3]=[CX3]")]
 PAT = [(n, Chem.MolFromSmarts(s)) for n, s in FG]
 
 import json as _json, os as _os

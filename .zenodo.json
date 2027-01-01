@@ -1,7 +1,7 @@
 {
   "title": "Data and code for: Coverage limits of the standard permeation test batteries for chemical protective clothing",
   "upload_type": "dataset",
-  "description": "Derived datasets and analysis code supporting the article 'Coverage limits of the standard permeation test batteries for chemical protective clothing: a validation gap in the last layer of protection'. Manufacturer permeation records are not redistributed; a source manifest with URLs, retrieval dates and SHA-256 checksums is provided together with the extraction code. Version 1.0.1 replaces eight structures after a check of every structure against the EPA CompTox Chemicals Dashboard and reconciles six chart entries whose printed name and CAS number disagree; see README.",
+  "description": "Derived datasets and analysis code supporting the article 'Coverage limits of the standard permeation test batteries for chemical protective clothing: a validation gap in the last layer of protection'. Manufacturer permeation records are not redistributed; a source manifest with URLs, retrieval dates and SHA-256 checksums is provided together with the extraction code. Version 1.0.2 corrects two functional-group patterns (ether, nitro) with no change to any result, replaces the censoring-aware estimate with the Turnbull nonparametric maximum-likelihood estimate, adds unit checks for all 22 patterns and includes files on which other scripts depend; see README.",
   "creators": [
     {
       "name": "Han, Inae",
@@ -24,5 +24,5 @@
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
